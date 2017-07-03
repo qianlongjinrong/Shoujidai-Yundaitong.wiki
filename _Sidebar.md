@@ -15,9 +15,9 @@
 
 ### [同步用户资料](https://github.com/qianlongjinrong/Shoujidai-Yundaitong/wiki/%E5%90%8C%E6%AD%A5%E7%94%A8%E6%88%B7%E8%B5%84%E6%96%99)
 
-#### [同步用户关键资料接口](https://github.com/qianlongjinrong/Shoujidai-Yundaitong/wiki/%E5%90%8C%E6%AD%A5%E7%94%A8%E6%88%B7%E8%B5%84%E6%96%99#1%E5%90%8C%E6%AD%A5%E7%94%A8%E6%88%B7%E5%85%B3%E9%94%AE%E8%B5%84%E6%96%99%E6%8E%A5%E5%8F%A3)
-#### [同步用户证明材料接口](https://github.com/qianlongjinrong/Shoujidai-Yundaitong/wiki/%E5%90%8C%E6%AD%A5%E7%94%A8%E6%88%B7%E8%B5%84%E6%96%99#2%E5%90%8C%E6%AD%A5%E7%94%A8%E6%88%B7%E8%AF%81%E6%98%8E%E6%9D%90%E6%96%99%E6%8E%A5%E5%8F%A3)
-#### [同步用户认证采集信息](https://github.com/qianlongjinrong/Shoujidai-Yundaitong/wiki/%E5%90%8C%E6%AD%A5%E7%94%A8%E6%88%B7%E8%B5%84%E6%96%99#3%E5%90%8C%E6%AD%A5%E7%94%A8%E6%88%B7%E8%AE%A4%E8%AF%81%E9%87%87%E9%9B%86%E4%BF%A1%E6%81%AF)
+* [同步用户关键资料接口](https://github.com/qianlongjinrong/Shoujidai-Yundaitong/wiki/%E5%90%8C%E6%AD%A5%E7%94%A8%E6%88%B7%E8%B5%84%E6%96%99#1%E5%90%8C%E6%AD%A5%E7%94%A8%E6%88%B7%E5%85%B3%E9%94%AE%E8%B5%84%E6%96%99%E6%8E%A5%E5%8F%A3)
+* [同步用户证明材料接口](https://github.com/qianlongjinrong/Shoujidai-Yundaitong/wiki/%E5%90%8C%E6%AD%A5%E7%94%A8%E6%88%B7%E8%B5%84%E6%96%99#2%E5%90%8C%E6%AD%A5%E7%94%A8%E6%88%B7%E8%AF%81%E6%98%8E%E6%9D%90%E6%96%99%E6%8E%A5%E5%8F%A3)
+* [同步用户认证采集信息](https://github.com/qianlongjinrong/Shoujidai-Yundaitong/wiki/%E5%90%8C%E6%AD%A5%E7%94%A8%E6%88%B7%E8%B5%84%E6%96%99#3%E5%90%8C%E6%AD%A5%E7%94%A8%E6%88%B7%E8%AE%A4%E8%AF%81%E9%87%87%E9%9B%86%E4%BF%A1%E6%81%AF)
 
 ### [信息认证](https://github.com/qianlongjinrong/Shoujidai-Yundaitong/wiki/%E4%BF%A1%E6%81%AF%E8%AE%A4%E8%AF%81)
 
