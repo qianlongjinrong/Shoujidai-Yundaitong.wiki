@@ -23,3 +23,7 @@
 ### [查询相关](https://github.com/qianlongjinrong/Shoujidai-Yundaitong/wiki/%E6%9F%A5%E8%AF%A2%E7%9B%B8%E5%85%B3)
 
 ## [需合作机构方提供的接口](https://github.com/qianlongjinrong/Shoujidai-Yundaitong/wiki/%E9%9C%80%E5%90%88%E4%BD%9C%E6%9C%BA%E6%9E%84%E6%96%B9%E6%8F%90%E4%BE%9B%E7%9A%84%E6%8E%A5%E5%8F%A3)
+
+### [订单状态回调接口](https://github.com/qianlongjinrong/Shoujidai-Yundaitong/wiki/%E9%9C%80%E5%90%88%E4%BD%9C%E6%9C%BA%E6%9E%84%E6%96%B9%E6%8F%90%E4%BE%9B%E7%9A%84%E6%8E%A5%E5%8F%A3#1%E8%AE%A2%E5%8D%95%E7%8A%B6%E6%80%81%E5%9B%9E%E8%B0%83%E6%8E%A5%E5%8F%A3)
+
+### [绑卡结果回调接口](https://github.com/qianlongjinrong/Shoujidai-Yundaitong/wiki/%E9%9C%80%E5%90%88%E4%BD%9C%E6%9C%BA%E6%9E%84%E6%96%B9%E6%8F%90%E4%BE%9B%E7%9A%84%E6%8E%A5%E5%8F%A3#2%E7%BB%91%E5%8D%A1%E7%BB%93%E6%9E%9C%E5%9B%9E%E8%B0%83%E6%8E%A5%E5%8F%A3)
