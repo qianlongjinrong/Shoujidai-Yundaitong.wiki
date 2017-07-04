@@ -35,10 +35,10 @@
   * [借款申请接口](https://github.com/qianlongjinrong/Shoujidai-Yundaitong/wiki/%E5%80%9F%E6%AC%BE%E7%94%B3%E8%AF%B7#3%E5%80%9F%E6%AC%BE%E7%94%B3%E8%AF%B7%E6%8E%A5%E5%8F%A3)
 
 
-+ [还款操作](https://github.com/qianlongjinrong/Shoujidai-Yundaitong/wiki/%E8%BF%98%E6%AC%BE%E6%93%8D%E4%BD%9C)
++ [还款操作](https://github.com/qianlongjinrong/Shoujidai-Yundaitong/wiki/%E8%BF%98%E6%AC%BE%E6%93%8D%E4%BD%9C%EF%BC%88%E6%9A%82%E4%B8%8D%E6%94%AF%E6%8C%81%EF%BC%89)
 
-  * [一键还款接口](https://github.com/qianlongjinrong/Shoujidai-Yundaitong/wiki/%E8%BF%98%E6%AC%BE%E6%93%8D%E4%BD%9C#1%E4%B8%80%E9%94%AE%E8%BF%98%E6%AC%BE%E6%8E%A5%E5%8F%A3)
-  * [百度钱包还款接口](https://github.com/qianlongjinrong/Shoujidai-Yundaitong/wiki/%E8%BF%98%E6%AC%BE%E6%93%8D%E4%BD%9C#2%E7%99%BE%E5%BA%A6%E9%92%B1%E5%8C%85%E8%BF%98%E6%AC%BE%E6%8E%A5%E5%8F%A3)
+  * [一键还款接口](https://github.com/qianlongjinrong/Shoujidai-Yundaitong/wiki/%E8%BF%98%E6%AC%BE%E6%93%8D%E4%BD%9C%EF%BC%88%E6%9A%82%E4%B8%8D%E6%94%AF%E6%8C%81%EF%BC%89#1%E4%B8%80%E9%94%AE%E8%BF%98%E6%AC%BE%E6%8E%A5%E5%8F%A3%E6%9A%82%E4%B8%8D%E6%94%AF%E6%8C%81)
+  * [百度钱包还款接口](https://github.com/qianlongjinrong/Shoujidai-Yundaitong/wiki/%E8%BF%98%E6%AC%BE%E6%93%8D%E4%BD%9C%EF%BC%88%E6%9A%82%E4%B8%8D%E6%94%AF%E6%8C%81%EF%BC%89#2%E7%99%BE%E5%BA%A6%E9%92%B1%E5%8C%85%E8%BF%98%E6%AC%BE%E6%8E%A5%E5%8F%A3%E6%9A%82%E4%B8%8D%E6%94%AF%E6%8C%81)
 
 
 + [查询相关](https://github.com/qianlongjinrong/Shoujidai-Yundaitong/wiki/%E6%9F%A5%E8%AF%A2%E7%9B%B8%E5%85%B3)
